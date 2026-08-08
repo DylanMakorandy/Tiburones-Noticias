@@ -1,0 +1,40 @@
+@charset "utf-8";
+
+#nacionales #contenido {
+    background-color: #e0f2fe;
+    width: auto;
+    height: auto;
+    display: inline-block;
+}
+
+#titulosdesubpaginas {
+    color: #032b45;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 34px; 
+    float: left;
+    text-align: center;
+    padding: 25px 100px;
+}
+
+#contenido img {
+    width: 600px;
+    height: 353px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#contenido p {
+    text-align: justify;
+    padding: 15px 45px;
+    color: #0f172a;
+}
+
+video {
+    width: 600px;
+    height: 353px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+}

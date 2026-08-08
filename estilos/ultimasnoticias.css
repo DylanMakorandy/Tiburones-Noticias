@@ -1,0 +1,45 @@
+@charset "utf-8";
+
+#noticia1 {
+    width: 1150px;
+    height: 300px;
+    background-color: #03182e;
+    padding-top: 4px;
+}
+
+#noticia1 #descripcion, #foto{
+    background-color: #bae6fd;
+    width: 573px;
+    height: 300px;
+    display: inline-block;
+}
+
+#foto{
+    background-color: #03182e;
+}
+
+#titulosdelindex {
+    color: #0284c7;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 27px;
+    float: left;
+    text-align: center;
+    padding: 20px 195px;
+}
+
+h2 {
+    color: #0f172a;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;    
+    float: left;
+    text-align: center;
+}
+
+p {
+    color: #0f172a;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+    float: left;
+    text-align: center;
+    padding: 15px;
+}
